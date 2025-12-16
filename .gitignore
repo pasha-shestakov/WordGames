@@ -1,0 +1,85 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# IDE specific
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.suo
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.unityproj
+*.booproj
+
+# Cache & generated data
+[Uu]ser[Ss]ettings/
+[Pp]ackage[Cc]ache/
+[Ss]treamingAssets/aa/*
+Library/
+
+# Builds and exports
+*.apk
+*.aab
+*.app
+*.xcarchive
+*.ipa
+*.exe
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+
+# Asset store tools
+[Aa]sset[Ss]toreTools*
+
+# MonoDevelop
+.mono/
+
+# Rider
+.idea/
+*.sln.DotSettings
+
+# Unity cloud diagnostics
+sysinfo.txt
+
+# Crash reports
+*.stacktrace
+
+# Addressables
+[Aa]ddressable[Aa]ssets[Dd]ata/
+[Aa]ddressables[Bb]uild[Tt]data/
+
+# Collaborate/PlasticSCM
+[Pp]lasticSCM/
+.collabignore
+
+# Auto generated Jetbrains
+*/ProjectSettings/AutoBuild.yaml
+
+# Generated Visual Scripting
+Assets/VisualScripting.Generated/
+
+# Misc
+*.bak
+*.orig
+*.tmp
+*.temp
+*.unitypackage
+*.DS_Store
+*.swp
+
